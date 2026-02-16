@@ -1,8 +1,9 @@
 export const RESTAURANT = {
   name: 'Madina Grill',
-  tagline: 'Compact halal grill takeaway — steak, ribs, wings & burgers. Local delivery available.',
+  tagline: 'Compact halal grill takeaway — grill, burgers, steaks, wings, biryani\'s. Local delivery available.',
   address: '135 Cannon St Rd, London E1 2LX',
   phone: '020 3645 3232',
+  phoneSecondary: '020 3645 5152',
   menuUrl: 'https://mggrill.co.uk',
   priceRange: '£10–20',
   map: {
@@ -15,11 +16,11 @@ export const RESTAURANT = {
     tiktok: 'https://www.tiktok.com/@madinagrillcannonst',
     instagram: 'https://www.instagram.com/madinagrillldn/',
     twitter: 'https://twitter.com/madinagrill',
-    tripadvisor: 'https://www.tripadvisor.co.uk/Restaurant_Review-g186338-d5113045-Reviews-Madina_Grill-London_England.html',
+    tripadvisor: 'https://www.tripadvisor.co.uk/Restaurant_Review-g186338-d12876551-Reviews-Madina_Grill-London_England.html',
   },
   reviews: {
     google: 'https://www.google.com/maps/search/?api=1&query=Madina+Grill+135+Cannon+St+Rd+London+E1+2LX',
-    tripadvisor: 'https://www.tripadvisor.co.uk/Restaurant_Review-g186338-d5113045-Reviews-Madina_Grill-London_England.html',
+    tripadvisor: 'https://www.tripadvisor.co.uk/Restaurant_Review-g186338-d12876551-Reviews-Madina_Grill-London_England.html',
   },
   services: ['Vegetarian options', 'Kids\' menu', 'Local delivery'],
   hours: [

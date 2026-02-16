@@ -17,9 +17,10 @@ export default function Hero() {
         <div className="hero-logo-wrap">
           <img src="/logo.png" alt="" className="hero-logo" />
         </div>
-        <p className="hero-tagline">Halal grill · Takeaway & delivery</p>
+        <p className="hero-tagline">Halal fusion grill · Takeaway & delivery</p>
         <h1 className="hero-title">{RESTAURANT.name}</h1>
-        <p className="hero-sub">Steak, ribs, wings & burgers</p>
+        <p className="hero-original">The only original</p>
+        <p className="hero-sub">Grill, burgers, steaks, wings, biryani&apos;s</p>
         <p className="hero-branch">One branch only · {RESTAURANT.address}</p>
         <div className="hero-quick-actions">
           <a href="#menu" className="hero-quick-btn hero-quick-btn-primary" onClick={scrollTo('menu')}>
@@ -34,7 +35,10 @@ export default function Hero() {
             We offer an excellent outside catering service for almost any occasion, including at short notice. Capacity 130+.
           </p>
           <p className="hero-catering-cta">
-            Call us for a quote: <a href={`tel:${RESTAURANT.phone.replace(/\s/g, '')}`}>{RESTAURANT.phone}</a>
+            For all inquiries, orders and bookings:{' '}
+            <a href={`tel:${RESTAURANT.phone.replace(/\s/g, '')}`}>{RESTAURANT.phone}</a>
+            {' · '}
+            <a href={`tel:${RESTAURANT.phoneSecondary.replace(/\s/g, '')}`}>{RESTAURANT.phoneSecondary}</a>
           </p>
         </div>
         <div className="hero-scroll">

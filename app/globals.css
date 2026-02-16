@@ -223,8 +223,17 @@ button {
   font-size: clamp(3rem, 10vw, 5rem);
   color: var(--white);
   line-height: 1.1;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
   letter-spacing: -0.02em;
+}
+
+.hero-original {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.5rem;
 }
 
 .hero-sub {
@@ -361,6 +370,11 @@ button {
     font-size: clamp(2.25rem, 12vw, 3.5rem);
   }
 
+  .hero-original {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+
   .hero-sub {
     font-size: 1rem;
   }
@@ -469,6 +483,17 @@ a.contact-card:hover {
   box-shadow: 0 8px 24px rgba(232, 93, 4, 0.12);
 }
 
+.contact-card-phone .contact-value-phones a {
+  color: var(--black);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-card-phone .contact-value-phones a:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
 .contact-card-address {
   cursor: default;
 }
@@ -534,6 +559,39 @@ a.contact-card:hover {
   font-weight: 500;
 }
 
+.contact-ramadan {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  padding-left: 0.75rem;
+  border-top: 1px solid var(--border);
+  border-left: 3px solid var(--orange);
+}
+
+.contact-ramadan-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray);
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.contact-ramadan-hours {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--black);
+  margin: 0;
+}
+
+.contact-ramadan-note {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin: 0.5rem 0 0;
+  line-height: 1.4;
+  font-style: italic;
+}
+
 .contact-meta p {
   font-size: 0.95rem;
   color: var(--black);
@@ -572,6 +630,13 @@ a.contact-card:hover {
   font-weight: 600;
   margin-bottom: 0.35rem;
   color: var(--black);
+}
+
+.contact-reviews-stats {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 0.5rem;
 }
 
 .contact-reviews-intro {
@@ -1031,8 +1096,39 @@ a.contact-card:hover {
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
   text-align: center;
+}
+
+.menu-open-pdf {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--orange);
+  border: 2px solid var(--orange);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-open-pdf:hover {
+  background: var(--orange-dark);
+  border-color: var(--orange-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(232, 93, 4, 0.35);
+}
+
+.menu-android-hint {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  margin: 0 0 1rem;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .menu-block-title {
@@ -1281,16 +1377,41 @@ a.contact-card:hover {
     padding: 1.5rem;
   }
 
+  .menu-embed-wrap {
+    overflow: hidden;
+  }
+
+  .menu-embed {
+    transform: scale(0.8);
+    transform-origin: top center;
+    width: 125%;
+    margin-left: -12.5%;
+  }
+
   .menu-embed-expand {
     top: 0.5rem;
     right: 0.5rem;
     width: 40px;
     height: 40px;
+    z-index: 3;
   }
 
   .menu-iframe {
     min-height: 400px;
     height: 60vh;
+  }
+
+  .menu-pdf-fullscreen-embed {
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 0.25rem;
+  }
+
+  .menu-pdf-fullscreen-iframe {
+    transform: scale(0.85);
+    transform-origin: top center;
+    width: 117.65%;
+    margin-left: -8.82%;
   }
 
   .menu-pdf-fullscreen-header {

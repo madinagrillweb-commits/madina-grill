@@ -43,13 +43,22 @@ export default function MenuSection() {
     <section className="menu-section" id="menu">
       <div className="menu-inner">
         <h2 className="section-title">Our Menus</h2>
-        <p className="menu-intro">Steak, ribs, wings, burgers and more. View our Ramadan and takeaway menus below.</p>
+        <p className="menu-intro">Grill, burgers, steaks, wings, biryani&apos;s and more. View our Ramadan and takeaway menus below.</p>
 
         {MENUS.map(({ id, label, path }) => (
           <div key={id} className="menu-block">
             <div className="menu-block-header">
               <h3 className="menu-block-title">{label}</h3>
+              <a
+                href={path}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="menu-open-pdf"
+              >
+                Open or download PDF
+              </a>
             </div>
+            <p className="menu-android-hint">If the menu doesn&apos;t display above, use the link above to open or download the PDF.</p>
             <div className="menu-embed-wrap">
               <button
                 type="button"

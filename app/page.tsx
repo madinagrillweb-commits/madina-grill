@@ -1,7 +1,7 @@
 import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
 import Gallery from '@/components/Gallery';
-import OffersSection from '@/components/OffersSection';
+import OffersSectionWithTimer from '@/components/OffersSectionWithTimer';
 import VideoSection from '@/components/VideoSection';
 import Contact from '@/components/Contact';
 import MenuSection from '@/components/MenuSection';
@@ -17,7 +17,7 @@ export default function Home() {
       <main>
         <Hero />
         <Gallery />
-        <OffersSection />
+        <OffersSectionWithTimer />
         <VideoSection />
         <MenuSection />
         <MapSection />
