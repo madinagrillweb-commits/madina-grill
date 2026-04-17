@@ -1,8 +1,9 @@
 MENU PDFs
 =========
-To show both menus on the website, add these PDF files in this folder (public/):
+Place these files in public/ (filenames must match exactly):
 
-  ramadan-menu.pdf   → Ramadan menu section
-  menu.pdf           → Takeaway menu section
+  dine-in-menu-2026.pdf      → Dine-in / table service menu (2026)
+  drinks-desserts-menu.pdf  → Drinks & desserts
+  menu.pdf                  → Takeaway
 
-The site will embed them for viewing (toolbar hidden where possible). "View PDF" opens the file in a new tab.
+The site embeds each for viewing (toolbar hidden where possible). "Open or download PDF" opens the file in a new tab.

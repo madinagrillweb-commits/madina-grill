@@ -8,7 +8,6 @@ import MenuSection from '@/components/MenuSection';
 import MapSection from '@/components/MapSection';
 import LeaveReviewSection from '@/components/LeaveReviewSection';
 import Footer from '@/components/Footer';
-import BackgroundMusic from '@/components/BackgroundMusic';
 
 export default function Home() {
   return (
@@ -25,7 +24,6 @@ export default function Home() {
         <LeaveReviewSection />
         <Footer />
       </main>
-      <BackgroundMusic />
     </>
   );
 }

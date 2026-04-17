@@ -3,8 +3,24 @@
 import { useState, useEffect } from 'react';
 
 const MENUS = [
-  { id: 'ramadan', label: 'Ramadan Menu', path: '/ramadan-menu.pdf' },
-  { id: 'takeaway', label: 'Takeaway Menu', path: '/menu.pdf' },
+  {
+    id: 'dine-in',
+    label: 'Dine-in menu',
+    description: 'Our in-restaurant offering for table service — refreshed for 2026.',
+    path: '/dine-in-menu-2026.pdf',
+  },
+  {
+    id: 'drinks-desserts',
+    label: 'Drinks & desserts',
+    description: 'Beverages, shakes, and sweet treats to complement your meal.',
+    path: '/drinks-desserts-menu.pdf',
+  },
+  {
+    id: 'takeaway',
+    label: 'Takeaway menu',
+    description: 'Grills, burgers, biryanis, and more — available for collection.',
+    path: '/menu.pdf',
+  },
 ] as const;
 
 function pdfViewUrl(path: string) {
@@ -43,9 +59,11 @@ export default function MenuSection() {
     <section className="menu-section" id="menu">
       <div className="menu-inner">
         <h2 className="section-title">Our Menus</h2>
-        <p className="menu-intro">Grill, burgers, steaks, wings, biryani&apos;s and more. View our Ramadan and takeaway menus below.</p>
+        <p className="menu-intro">
+          Whether you are dining with us or ordering to go, you will find the same quality across our kitchen and bar. Menus are listed in order: dine-in, drinks &amp; desserts, then takeaway. Preview each PDF below, expand for a clearer view, or open in a new tab to save or print.
+        </p>
 
-        {MENUS.map(({ id, label, path }) => (
+        {MENUS.map(({ id, label, description, path }) => (
           <div key={id} className="menu-block">
             <div className="menu-block-header">
               <h3 className="menu-block-title">{label}</h3>
@@ -58,7 +76,10 @@ export default function MenuSection() {
                 Open or download PDF
               </a>
             </div>
-            <p className="menu-android-hint">If the menu doesn&apos;t display above, use the link above to open or download the PDF.</p>
+            <p className="menu-block-lede">{description}</p>
+            <p className="menu-android-hint">
+              If the preview does not load on your device, use the link above to open or download the PDF.
+            </p>
             <div className="menu-embed-wrap">
               <button
                 type="button"

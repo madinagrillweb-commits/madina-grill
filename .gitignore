@@ -28,3 +28,6 @@ npm-debug.log*
 
 # Vercel
 .vercel
+
+# Local credentials (never commit)
+MADINA GRILL/EMAIL AND PASSWORD.rtf

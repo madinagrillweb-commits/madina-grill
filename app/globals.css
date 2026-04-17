@@ -1152,6 +1152,15 @@ a.contact-card:hover {
   border-radius: 2px;
 }
 
+.menu-block-lede {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+  text-align: center;
+  margin: 0 auto 0.75rem;
+  max-width: 36rem;
+}
+
 .btn-view-pdf {
   flex-shrink: 0;
 }
@@ -1666,53 +1675,6 @@ a.contact-card:hover {
 }
 
 /* ---- Edit placeholders (localStorage) ---- */
-/* ---- Background music ---- */
-.bg-music-btn {
-  position: fixed;
-  bottom: 1.25rem;
-  left: 1.25rem;
-  z-index: 99;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.5rem 0.9rem;
-  border-radius: 999px;
-  background: var(--black);
-  color: var(--white);
-  border: 2px solid var(--orange);
-  font-size: 0.9rem;
-  font-weight: 600;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
-  transition: transform 0.2s, background 0.2s;
-}
-
-.bg-music-btn:hover {
-  background: var(--orange);
-  transform: scale(1.05);
-}
-
-.bg-music-icon {
-  font-size: 1.1rem;
-}
-
-.bg-music-icon-muted {
-  opacity: 0.8;
-}
-
-.bg-music-label {
-  font-family: 'Outfit', sans-serif;
-}
-
-@media (max-width: 480px) {
-  .bg-music-btn {
-    bottom: 1rem;
-    left: 1rem;
-    padding: 0.45rem 0.75rem;
-    font-size: 0.85rem;
-  }
-}
-
-/* ---- Edit placeholders ---- */
 .edit-placeholder-trigger {
   position: fixed;
   bottom: 1.25rem;
